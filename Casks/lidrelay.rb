@@ -17,4 +17,11 @@ cask "lidrelay" do
     "~/Library/Logs/LidRelay.log",
     "~/Library/Preferences/in.karanbansal.lidrelay.plist",
   ]
+
+  caveats <<~EOS
+    LidRelay #{version} is a pre-release for testers. A handover by hand works
+    with a Magic Keyboard and a Magic Mouse. The lid doing it on its own is not
+    tested yet. What is tested and what is not:
+      https://github.com/karanb192/lidrelay#status
+  EOS
 end
