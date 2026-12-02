@@ -1,6 +1,6 @@
 cask "lidrelay" do
-  version "0.1.0"
-  sha256 "3b99ca8f10bcff4faf4e0586a168c4ab0f5569465ed797c4dc9cbd67fff04a12"
+  version "0.1.1"
+  sha256 "b4a6e5c2ee960f8666c731b20a760b2568c933527082eacd88f043427a328b22"
 
   url "https://github.com/karanb192/lidrelay/releases/download/v#{version}/LidRelay-#{version}-mac.zip"
   name "LidRelay"
