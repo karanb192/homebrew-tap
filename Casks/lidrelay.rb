@@ -19,9 +19,8 @@ cask "lidrelay" do
   ]
 
   caveats <<~EOS
-    LidRelay #{version} is a pre-release for testers. A handover by hand works
-    with a Magic Keyboard and a Magic Mouse. The lid doing it on its own is not
-    tested yet. What is tested and what is not:
-      https://github.com/karanb192/lidrelay#status
+    LidRelay #{version} is a pre-release for testers. Its release notes say
+    what has been tried on hardware and what has not:
+      https://github.com/karanb192/lidrelay/releases/tag/v#{version}
   EOS
 end
