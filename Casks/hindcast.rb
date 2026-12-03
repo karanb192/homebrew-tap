@@ -1,10 +1,10 @@
 cask "hindcast" do
-  version "0.1.3"
-  sha256 "9a8215d7bcaaf452ac28093f73e4c27642f5b91fb6aa0ec8bb6e500806576e5c"
+  version "0.2.0"
+  sha256 "700ac99282ed72d4f581b3f141422ddfecde48682d03b0d9eca2c9a3b7f6236a"
 
   url "https://github.com/karanb192/hindcast/releases/download/v#{version}/Hindcast-#{version}-arm64-mac.zip"
   name "Hindcast"
-  desc "Browse, search, and replay every Claude Code session on your Mac"
+  desc "Browse, search, and replay Claude Code, Codex, and Grok sessions"
   homepage "https://github.com/karanb192/hindcast"
 
   livecheck do
@@ -14,6 +14,7 @@ cask "hindcast" do
 
   depends_on arch: :arm64
   depends_on formula: "ripgrep"
+  depends_on :macos
 
   app "Hindcast.app"
 
