@@ -1,6 +1,6 @@
 cask "hindcast" do
-  version "0.2.0"
-  sha256 "700ac99282ed72d4f581b3f141422ddfecde48682d03b0d9eca2c9a3b7f6236a"
+  version "0.2.1"
+  sha256 "5429f18492a51bdf2a22b8b0c37502da956005f278f142630738024532285de6"
 
   url "https://github.com/karanb192/hindcast/releases/download/v#{version}/Hindcast-#{version}-arm64-mac.zip"
   name "Hindcast"
@@ -13,7 +13,6 @@ cask "hindcast" do
   end
 
   depends_on arch: :arm64
-  depends_on formula: "ripgrep"
   depends_on :macos
 
   app "Hindcast.app"
